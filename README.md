@@ -188,6 +188,7 @@ Commit to Repository
 | [0498-diagonal-traverse](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0498-diagonal-traverse) |
 | [0506-relative-ranks](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0506-relative-ranks) |
 | [1019-next-greater-node-in-linked-list](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/1019-next-greater-node-in-linked-list) |
+| [1470-shuffle-the-array](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/1929-concatenation-of-array) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## Sorting
