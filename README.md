@@ -207,6 +207,7 @@ Commit to Repository
 | [0001-two-sum](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0001-two-sum) |
 | [0036-valid-sudoku](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0036-valid-sudoku) |
 | [0142-linked-list-cycle-ii](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0142-linked-list-cycle-ii) |
+| [0160-intersection-of-two-linked-lists](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0160-intersection-of-two-linked-lists) |
 | [0268-missing-number](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0383-ransom-note) |
@@ -235,6 +236,7 @@ Commit to Repository
 | [0092-reverse-linked-list-ii](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0092-reverse-linked-list-ii) |
 | [0142-linked-list-cycle-ii](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0142-linked-list-cycle-ii) |
 | [0147-insertion-sort-list](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0147-insertion-sort-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0237-delete-node-in-a-linked-list) |
@@ -252,6 +254,7 @@ Commit to Repository
 | [0027-remove-element](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0027-remove-element) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0142-linked-list-cycle-ii](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0142-linked-list-cycle-ii) |
+| [0160-intersection-of-two-linked-lists](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0876-middle-of-the-linked-list) |
