@@ -218,6 +218,7 @@ Commit to Repository
 | [0008-string-to-integer-atoi](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0008-string-to-integer-atoi) |
 | [0290-word-pattern](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0383-ransom-note) |
+| [1544-make-the-string-great](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/1544-make-the-string-great) |
 ## Counting
 |  |
 | ------- |
@@ -263,6 +264,7 @@ Commit to Repository
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0234-palindrome-linked-list) |
 | [1019-next-greater-node-in-linked-list](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/1019-next-greater-node-in-linked-list) |
+| [1544-make-the-string-great](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/1544-make-the-string-great) |
 | [2487-remove-nodes-from-linked-list](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/2487-remove-nodes-from-linked-list) |
 ## Recursion
 |  |
