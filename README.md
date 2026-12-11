@@ -185,6 +185,7 @@ Commit to Repository
 | [0119-pascals-triangle-ii](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0119-pascals-triangle-ii) |
 | [0189-rotate-array](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0268-missing-number) |
+| [0380-insert-delete-getrandom-o1](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0380-insert-delete-getrandom-o1) |
 | [0498-diagonal-traverse](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0498-diagonal-traverse) |
 | [0506-relative-ranks](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0506-relative-ranks) |
 | [1019-next-greater-node-in-linked-list](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/1019-next-greater-node-in-linked-list) |
@@ -210,6 +211,7 @@ Commit to Repository
 | [0160-intersection-of-two-linked-lists](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0160-intersection-of-two-linked-lists) |
 | [0268-missing-number](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0290-word-pattern) |
+| [0380-insert-delete-getrandom-o1](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0380-insert-delete-getrandom-o1) |
 | [0383-ransom-note](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0383-ransom-note) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## String
@@ -281,6 +283,7 @@ Commit to Repository
 | [0066-plus-one](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0268-missing-number) |
+| [0380-insert-delete-getrandom-o1](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0380-insert-delete-getrandom-o1) |
 | [0382-linked-list-random-node](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0382-linked-list-random-node) |
 ## Binary Search
 |  |
@@ -299,6 +302,7 @@ Commit to Repository
 ## Randomized
 |  |
 | ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0380-insert-delete-getrandom-o1) |
 | [0382-linked-list-random-node](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0382-linked-list-random-node) |
 ## Matrix
 |  |
@@ -325,4 +329,8 @@ Commit to Repository
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0268-missing-number) |
+## Design
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0380-insert-delete-getrandom-o1) |
 <!---LeetCode Topics End-->
