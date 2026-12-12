@@ -186,6 +186,7 @@ Commit to Repository
 | [0189-rotate-array](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0268-missing-number) |
 | [0380-insert-delete-getrandom-o1](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0380-insert-delete-getrandom-o1) |
+| [0496-next-greater-element-i](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0496-next-greater-element-i) |
 | [0498-diagonal-traverse](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0498-diagonal-traverse) |
 | [0506-relative-ranks](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0506-relative-ranks) |
 | [1019-next-greater-node-in-linked-list](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/1019-next-greater-node-in-linked-list) |
@@ -213,6 +214,7 @@ Commit to Repository
 | [0290-word-pattern](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0290-word-pattern) |
 | [0380-insert-delete-getrandom-o1](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0380-insert-delete-getrandom-o1) |
 | [0383-ransom-note](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0383-ransom-note) |
+| [0496-next-greater-element-i](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0496-next-greater-element-i) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## String
 |  |
@@ -265,6 +267,7 @@ Commit to Repository
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0234-palindrome-linked-list) |
+| [0496-next-greater-element-i](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0496-next-greater-element-i) |
 | [1019-next-greater-node-in-linked-list](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/1019-next-greater-node-in-linked-list) |
 | [1544-make-the-string-great](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/1544-make-the-string-great) |
 | [2487-remove-nodes-from-linked-list](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/2487-remove-nodes-from-linked-list) |
@@ -293,6 +296,7 @@ Commit to Repository
 ## Monotonic Stack
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0496-next-greater-element-i) |
 | [1019-next-greater-node-in-linked-list](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/1019-next-greater-node-in-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/2487-remove-nodes-from-linked-list) |
 ## Reservoir Sampling
