@@ -220,6 +220,7 @@ Commit to Repository
 |  |
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0008-string-to-integer-atoi) |
+| [0020-valid-parentheses](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0020-valid-parentheses) |
 | [0290-word-pattern](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0383-ransom-note) |
 | [1544-make-the-string-great](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/1544-make-the-string-great) |
@@ -266,6 +267,7 @@ Commit to Repository
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0020-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0496-next-greater-element-i) |
 | [1019-next-greater-node-in-linked-list](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/1019-next-greater-node-in-linked-list) |
@@ -337,4 +339,8 @@ Commit to Repository
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0380-insert-delete-getrandom-o1) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
