@@ -268,6 +268,7 @@ Commit to Repository
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0020-valid-parentheses) |
+| [0144-binary-tree-preorder-traversal](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0144-binary-tree-preorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0496-next-greater-element-i) |
 | [1019-next-greater-node-in-linked-list](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/1019-next-greater-node-in-linked-list) |
@@ -349,6 +350,7 @@ Commit to Repository
 | [0100-same-tree](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0144-binary-tree-preorder-traversal) |
 | [0404-sum-of-left-leaves](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0404-sum-of-left-leaves) |
 ## Depth-First Search
 |  |
@@ -356,6 +358,7 @@ Commit to Repository
 | [0100-same-tree](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0144-binary-tree-preorder-traversal) |
 | [0404-sum-of-left-leaves](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0404-sum-of-left-leaves) |
 ## Breadth-First Search
 |  |
@@ -370,5 +373,6 @@ Commit to Repository
 | [0100-same-tree](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0144-binary-tree-preorder-traversal) |
 | [0404-sum-of-left-leaves](https://github.com/AnshuShee/Leet-Code-By-Anshu/tree/master/0404-sum-of-left-leaves) |
 <!---LeetCode Topics End-->
