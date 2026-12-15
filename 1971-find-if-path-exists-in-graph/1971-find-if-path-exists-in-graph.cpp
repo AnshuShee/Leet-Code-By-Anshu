@@ -1,36 +1,53 @@
+
 class Solution {
 public:
-    bool validPath(int n, vector<vector<int>>& edges, int source, int destination) {
-        if(source  == destination ) return true;
 
-        vector<vector<int>> adj(n);
+    void addEdges(vector<list<int>>& g, int x, int y) {
+        g[x].push_back(y);
+        g[y].push_back(x);
+    }
 
-        for(const auto& edge:edges){
-            adj[edge[0]].push_back(edge[1]);
-            adj[edge[1]].push_back(edge[0]);
+    bool bfsTraversal(vector<list<int>>& g, int source, int destination) {
 
-        }
-        vector<bool> visited(n, false);
-        queue<int>q;
+        vector<bool> arr(g.size(), false);
+        queue<int> q;
 
-        visited[source] = true;
         q.push(source);
+        arr[source] = true;
 
-        while(!q.empty()){
-            int curr = q.front();
+        while(!q.empty()) {
+
+            int currNode = q.front();
             q.pop();
 
-            if(curr == destination) return true;
-
-            for(int neighbor: adj[curr]){
-                if(!visited[neighbor]){
-                    visited[neighbor] = true;
-                    q.push(neighbor);
-
-                }
+            if(currNode == destination) {
+                return true;
             }
 
+            for(int neighbor : g[currNode]) {
+
+                if(!arr[neighbor]) {
+                    arr[neighbor] = true;
+                    q.push(neighbor);
+                }
+            }
         }
+
         return false;
+    }
+
+    bool validPath(int n, vector<vector<int>>& edges, int source, int destination) {
+
+        vector<list<int>> g(n);
+
+        for(int i = 0; i < edges.size(); i++) {
+
+            int x = edges[i][0];
+            int y = edges[i][1];
+
+            addEdges(g, x, y);
+        }
+
+        return bfsTraversal(g, source, destination);
     }
 };
